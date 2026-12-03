@@ -47,7 +47,7 @@ This project was originally made by my friend, ahmojunior. The idea is pretty si
 ## 🖥️ My setup
 
 - **Main rig:** Arch Linux
-- **Home server:** Raspberry Pi 5 (ATICOM)
+- **Home server:** Raspberry Pi 5 
 
 ---
 
